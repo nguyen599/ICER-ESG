@@ -1,0 +1,13 @@
+# Python 3.12. The LLM runs in a separate vLLM server (see README).
+numpy>=2.0
+pandas>=2.2
+pyarrow>=23.0
+scipy>=1.13
+scikit-learn>=1.5
+torch>=2.10
+transformers==5.20.*    # later versions change the gte-large-en-v1.5 embeddings
+bm25s>=0.3.10
+nltk>=3.8
+pymupdf>=1.24           # standards and external-benchmark PDFs
+openpyxl>=3.1           # ClimRetrieve spreadsheets
+umap-learn>=0.5         # RAPTOR baseline

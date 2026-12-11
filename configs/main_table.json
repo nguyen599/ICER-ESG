@@ -1,0 +1,397 @@
+{
+ "columns": [
+  [
+   "test_gri",
+   "pcov"
+  ],
+  [
+   "test_gri",
+   "segcov"
+  ],
+  [
+   "test_gri",
+   "complete"
+  ],
+  [
+   "test_gri",
+   "pcov_2"
+  ],
+  [
+   "test_gri",
+   "complete_2"
+  ],
+  [
+   "test_esrs",
+   "pcov"
+  ],
+  [
+   "test_esrs",
+   "segcov"
+  ],
+  [
+   "test_esrs",
+   "complete"
+  ],
+  [
+   "test_esrs",
+   "pcov_2"
+  ],
+  [
+   "test_esrs",
+   "complete_2"
+  ]
+ ],
+ "rows": [
+  [
+   "BM25",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "bm25"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "bm25"
+    ]
+   }
+  ],
+  [
+   "BGE-M3",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "dense"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "dense"
+    ]
+   }
+  ],
+  [
+   "gte-large-en-v1.5",
+   {
+    "test_gri": [
+     "test_gri_rank_gte.csv",
+     "gte"
+    ],
+    "test_esrs": [
+     "test_esrs_rank_gte.csv",
+     "gte"
+    ]
+   }
+  ],
+  [
+   "Qwen3-Embedding-4B",
+   {
+    "test_gri": [
+     "test_gri_rank_qwen3emb_eos.csv",
+     "qwen3emb_eos"
+    ],
+    "test_esrs": [
+     "test_esrs_rank_qwen3emb_eos.csv",
+     "qwen3emb_eos"
+    ]
+   }
+  ],
+  [
+   "Qwen3-Emb-4B + dedup",
+   {
+    "test_gri": [
+     "test_gri_rank_qwen3emb_eos.csv",
+     "qwen3emb_eos_dedup"
+    ],
+    "test_esrs": [
+     "test_esrs_rank_qwen3emb_eos.csv",
+     "qwen3emb_eos_dedup"
+    ]
+   }
+  ],
+  [
+   "gte-FT",
+   {
+    "test_gri": [
+     "test_gri_rank_gte-ft.csv",
+     "gte-ft"
+    ],
+    "test_esrs": [
+     "test_esrs_rank_gte-ft.csv",
+     "gte-ft"
+    ]
+   }
+  ],
+  [
+   "gte-FT + dedup",
+   {
+    "test_gri": [
+     "test_gri_rank_gte-ft.csv",
+     "gte-ft_dedup"
+    ],
+    "test_esrs": [
+     "test_esrs_rank_gte-ft.csv",
+     "gte-ft_dedup"
+    ]
+   }
+  ],
+  [
+   "Hybrid (RRF)",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "hybrid"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "hybrid"
+    ]
+   }
+  ],
+  [
+   "Hybrid+CE",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "hybrid_ce"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "hybrid_ce"
+    ]
+   }
+  ],
+  [
+   "BM25 + dedup",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "bm25_dedup"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "bm25_dedup"
+    ]
+   }
+  ],
+  [
+   "Hybrid + dedup",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "hybrid_dedup"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "hybrid_dedup"
+    ]
+   }
+  ],
+  [
+   "Hybrid+CE + dedup",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "hybrid_ce_dedup"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "hybrid_ce_dedup"
+    ]
+   }
+  ],
+  [
+   "Calibrated Hybrid+CE + dedup",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "hybrid_ce_cal_dedup"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "hybrid_ce_cal_dedup"
+    ]
+   }
+  ],
+  [
+   "MMR",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "mmr_0.9"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "mmr_0.9"
+    ]
+   }
+  ],
+  [
+   "xQuAD + ICER aspects",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "xquad_0.9"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "xquad_0.9"
+    ]
+   }
+  ],
+  [
+   "GeoRAG-style",
+   {
+    "test_gri": [
+     "test_gri_title_s0_main.csv",
+     "cov_fl"
+    ],
+    "test_esrs": [
+     "test_esrs_title_s0_main.csv",
+     "cov_fl"
+    ]
+   }
+  ],
+  [
+   "SetR",
+   {
+    "test_gri": [
+     "test_gri_std_s0_llmbase_setr.csv",
+     "setr"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_llmbase_setr.csv",
+     "setr"
+    ]
+   }
+  ],
+  [
+   "AdaGReS",
+   {
+    "test_gri": [
+     "test_gri_std_s0g_tokx3.csv",
+     "tok_adagres"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0g_tokx3.csv",
+     "tok_adagres"
+    ]
+   }
+  ],
+  [
+   "Context Bubble-style",
+   {
+    "test_gri": [
+     "test_gri_std_s0g_tokx3.csv",
+     "tok_bubble"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0g_tokx3.csv",
+     "tok_bubble"
+    ]
+   }
+  ],
+  [
+   "BESC-style",
+   {
+    "test_gri": [
+     "test_gri_std_s0g_tokx3.csv",
+     "besc"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0g_tokx3.csv",
+     "besc"
+    ]
+   }
+  ],
+  [
+   "Decomposition + RRF",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "decomp_rrf"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "decomp_rrf"
+    ]
+   }
+  ],
+  [
+   "Decomposition + RRF + dedup",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "decomp_rrf_dedup"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "decomp_rrf_dedup"
+    ]
+   }
+  ],
+  [
+   "IRCoT-style",
+   {
+    "test_gri": [
+     "test_gri_std_s0_llmbase_ircot.csv",
+     "ircot"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_llmbase_ircot.csv",
+     "ircot"
+    ]
+   }
+  ],
+  [
+   "IRCoT-style + dedup",
+   {
+    "test_gri": [
+     "test_gri_std_s0_llmbase_ircot.csv",
+     "ircot_dedup"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_llmbase_ircot.csv",
+     "ircot_dedup"
+    ]
+   }
+  ],
+  [
+   "RAPTOR",
+   {
+    "test_gri": [
+     "test_gri_raptor.csv",
+     "raptor"
+    ],
+    "test_esrs": [
+     "test_esrs_raptor.csv",
+     "raptor"
+    ]
+   }
+  ],
+  [
+   "ICER",
+   {
+    "test_gri": [
+     "test_gri_std_s0_rr2.csv",
+     "icer_R2"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_rr2.csv",
+     "icer_R2"
+    ]
+   }
+  ],
+  [
+   "ICER-FT",
+   {
+    "test_gri": [
+     "test_gri_ft_s0_ftrr2.csv",
+     "icer_R2"
+    ],
+    "test_esrs": [
+     "test_esrs_ft_s0_ftrr2.csv",
+     "icer_R2"
+    ]
+   }
+  ]
+ ]
+}

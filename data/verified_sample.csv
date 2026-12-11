@@ -1,0 +1,81 @@
+rid,corpus,report,dispersion
+r978,test_gri,HYUNDAI_2023,single
+r1239,test_gri,KERRY GROUP_2023,single
+r1261,test_gri,KIA_2024,single
+r932,test_gri,AB SKF_2023,single
+r960,test_gri,HYUNDAI_2023,single
+r1455,test_gri,LACTALIS_2023,single
+r923,test_gri,AB SKF_2023,single
+r1412,test_gri,KPN_2023,single
+r1304,test_gri,KIA_2024,single
+r1226,test_gri,KERRY GROUP_2023,single
+r1591,test_gri,TRAIN_90,dispersed
+r1651,test_gri,TRELLEBORG_2023,dispersed
+r1580,test_gri,TRAIN_90,dispersed
+r1288,test_gri,KIA_2024,dispersed
+r1116,test_gri,HYUNDAI_2024,dispersed
+r1569,test_gri,TRAIN_90,dispersed
+r1612,test_gri,TRELLEBORG_2023,dispersed
+r1586,test_gri,TRAIN_90,dispersed
+r1154,test_gri,HYUNDAI_2024,dispersed
+r1294,test_gri,KIA_2024,dispersed
+r1205,test_gri,KERRY GROUP_2023,single
+r1660,test_gri,TRELLEBORG_2023,single
+r1094,test_gri,HYUNDAI_2024,single
+r1157,test_gri,HYUNDAI_2024,single
+r1233,test_gri,KERRY GROUP_2023,single
+r940,test_gri,AB SKF_2023,single
+r901,test_gri,AB SKF_2023,single
+r1465,test_gri,LACTALIS_2023,single
+r910,test_gri,AB SKF_2023,single
+r1437,test_gri,LACTALIS_2023,single
+r1171,test_gri,KERRY GROUP_2023,dispersed
+r1606,test_gri,TRELLEBORG_2023,dispersed
+r1514,test_gri,TOYOTA_2023,dispersed
+r1480,test_gri,LACTALIS_2023,dispersed
+r1083,test_gri,HYUNDAI_2024,dispersed
+r1366,test_gri,KPN_2023,dispersed
+r1361,test_gri,KPN_2023,dispersed
+r1599,test_gri,TRAIN_90,dispersed
+r1668,test_gri,TRELLEBORG_2023,dispersed
+r1113,test_gri,HYUNDAI_2024,dispersed
+r1681,test_esrs,ARLA_2023,single
+r1850,test_esrs,FORD_2024,single
+r2353,test_esrs,VANDEMOORTELE_2023,single
+r1867,test_esrs,HELVAR_2023,single
+r1914,test_esrs,HELVAR_2023,single
+r2061,test_esrs,HYUNDAI_2024_ESRS,single
+r1714,test_esrs,ARLA_2023,single
+r1766,test_esrs,CTP_2023,single
+r1973,test_esrs,HYUNDAI_2023_ESRS,single
+r2294,test_esrs,SKODA_2023,single
+r2335,test_esrs,VANDEMOORTELE_2023,dispersed
+r2071,test_esrs,HYUNDAI_2024_ESRS,dispersed
+r2132,test_esrs,SANTADER_2023,dispersed
+r2131,test_esrs,SANTADER_2023,dispersed
+r1982,test_esrs,HYUNDAI_2023_ESRS,dispersed
+r2168,test_esrs,SANTADER_2023,dispersed
+r1834,test_esrs,FORD_2024,dispersed
+r1688,test_esrs,ARLA_2023,dispersed
+r1950,test_esrs,HH_2023,dispersed
+r1755,test_esrs,CTP_2023,dispersed
+r2248,test_esrs,SKODA_2023,single
+r1908,test_esrs,HELVAR_2023,single
+r2090,test_esrs,HYUNDAI_2024_ESRS,single
+r1895,test_esrs,HELVAR_2023,single
+r1959,test_esrs,HH_2023,single
+r2366,test_esrs,VANDEMOORTELE_2023,single
+r1859,test_esrs,HELVAR_2023,single
+r2103,test_esrs,HYUNDAI_2024_ESRS,single
+r2186,test_esrs,SGL_2023,single
+r1756,test_esrs,CTP_2023,single
+r1986,test_esrs,HYUNDAI_2023_ESRS,dispersed
+r2075,test_esrs,HYUNDAI_2024_ESRS,dispersed
+r2301,test_esrs,SKODA_2023,dispersed
+r2159,test_esrs,SANTADER_2023,dispersed
+r2133,test_esrs,SANTADER_2023,dispersed
+r2237,test_esrs,SKODA_2023,dispersed
+r2077,test_esrs,HYUNDAI_2024_ESRS,dispersed
+r1937,test_esrs,HH_2023,dispersed
+r2368,test_esrs,VANDEMOORTELE_2023,dispersed
+r1725,test_esrs,ARLA_2023,dispersed

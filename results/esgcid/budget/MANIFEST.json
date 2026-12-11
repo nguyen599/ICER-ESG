@@ -1,0 +1,271 @@
+{
+ "_note": "Exact-token reruns of the LLM baselines and RAPTOR and the deduplicated IRCoT-style and gte-FT rows under the token budget (Table S7): identifiers and metrics only. Regenerate Table S7 with scripts/analysis/budget_table.py results/esgcid results/esgcid/budget --sel-tag std_s0g_tokx3 --llm-tag std_s0g --exact.",
+ "files": {
+  "test_esrs_budget_dedup.csv": {
+   "rows": 2788,
+   "requirements": 697,
+   "methods": [
+    "gteft_dedup_k10",
+    "ircot_dedup_k10",
+    "tokx_gteft_dedup",
+    "tokx_ircot_dedup"
+   ],
+   "columns": [
+    "rid",
+    "report",
+    "method",
+    "delta",
+    "n_gold",
+    "pcov",
+    "segcov",
+    "complete",
+    "red",
+    "n_sel",
+    "k_used",
+    "tokens"
+   ],
+   "dropped": [
+    "sel"
+   ],
+   "sha256": "f1b1f75ec72a3adc05a4b01f594aaff6e54df8de843ac796e491bdb28f808876"
+  },
+  "test_esrs_raptor.csv": {
+   "rows": 2091,
+   "requirements": 697,
+   "methods": [
+    "raptor",
+    "tok_raptor",
+    "tokx_raptor"
+   ],
+   "columns": [
+    "rid",
+    "report",
+    "split",
+    "topic",
+    "method",
+    "delta",
+    "n_gold",
+    "pcov",
+    "segcov",
+    "complete",
+    "red",
+    "n_sel",
+    "k_used",
+    "mrr",
+    "ndcg",
+    "tokens_c4",
+    "tokens_exact"
+   ],
+   "dropped": [
+    "sel",
+    "ranked"
+   ],
+   "sha256": "4887a287a58c5f9d7a23ee8b3fb4eb7c7427ef4ea5f58d6b06cb528b8df1045a"
+  },
+  "test_esrs_std_s0g_llmbase_ircot.csv": {
+   "rows": 2788,
+   "requirements": 697,
+   "methods": [
+    "ircot",
+    "ircot_dedup",
+    "tok_ircot",
+    "tokx_ircot"
+   ],
+   "columns": [
+    "rid",
+    "report",
+    "split",
+    "topic",
+    "method",
+    "delta",
+    "n_gold",
+    "pcov",
+    "segcov",
+    "complete",
+    "red",
+    "n_sel",
+    "k_used",
+    "mrr",
+    "ndcg",
+    "calls",
+    "ptok",
+    "ctok",
+    "lat",
+    "tokens_c4",
+    "tokens_exact"
+   ],
+   "dropped": [
+    "sel"
+   ],
+   "sha256": "76813485158f52148307d60876742a3190a5fbfd13d05ce9f7719ec0a72c7386"
+  },
+  "test_esrs_std_s0g_llmbase_setr.csv": {
+   "rows": 2788,
+   "requirements": 697,
+   "methods": [
+    "setr",
+    "setr_only",
+    "tok_setr",
+    "tokx_setr"
+   ],
+   "columns": [
+    "rid",
+    "report",
+    "split",
+    "topic",
+    "method",
+    "delta",
+    "n_gold",
+    "pcov",
+    "segcov",
+    "complete",
+    "red",
+    "n_sel",
+    "k_used",
+    "n_raw",
+    "ptok",
+    "ctok",
+    "lat",
+    "tokens_c4",
+    "tokens_exact"
+   ],
+   "dropped": [
+    "sel"
+   ],
+   "sha256": "81068d2a16d8ecc000068a8c0ad8e3a984f88930c187d9f5229418e27e7a2258"
+  },
+  "test_gri_budget_dedup.csv": {
+   "rows": 3148,
+   "requirements": 787,
+   "methods": [
+    "gteft_dedup_k10",
+    "ircot_dedup_k10",
+    "tokx_gteft_dedup",
+    "tokx_ircot_dedup"
+   ],
+   "columns": [
+    "rid",
+    "report",
+    "method",
+    "delta",
+    "n_gold",
+    "pcov",
+    "segcov",
+    "complete",
+    "red",
+    "n_sel",
+    "k_used",
+    "tokens"
+   ],
+   "dropped": [
+    "sel"
+   ],
+   "sha256": "be94536ac695671c061dfe01d367ba52ed573040fc431af2f4c4ec8fdf023d3f"
+  },
+  "test_gri_raptor.csv": {
+   "rows": 2361,
+   "requirements": 787,
+   "methods": [
+    "raptor",
+    "tok_raptor",
+    "tokx_raptor"
+   ],
+   "columns": [
+    "rid",
+    "report",
+    "split",
+    "topic",
+    "method",
+    "delta",
+    "n_gold",
+    "pcov",
+    "segcov",
+    "complete",
+    "red",
+    "n_sel",
+    "k_used",
+    "mrr",
+    "ndcg",
+    "tokens_c4",
+    "tokens_exact"
+   ],
+   "dropped": [
+    "sel",
+    "ranked"
+   ],
+   "sha256": "03ca0a04c72e52473ca9e36956a7717a68d049443c30585685a7277a259ff580"
+  },
+  "test_gri_std_s0g_llmbase_ircot.csv": {
+   "rows": 3148,
+   "requirements": 787,
+   "methods": [
+    "ircot",
+    "ircot_dedup",
+    "tok_ircot",
+    "tokx_ircot"
+   ],
+   "columns": [
+    "rid",
+    "report",
+    "split",
+    "topic",
+    "method",
+    "delta",
+    "n_gold",
+    "pcov",
+    "segcov",
+    "complete",
+    "red",
+    "n_sel",
+    "k_used",
+    "mrr",
+    "ndcg",
+    "calls",
+    "ptok",
+    "ctok",
+    "lat",
+    "tokens_c4",
+    "tokens_exact"
+   ],
+   "dropped": [
+    "sel"
+   ],
+   "sha256": "d8c9efb66c603eadf492bce26f9eb542fc4dcaf468ea8ca5bc24b7456f82dff3"
+  },
+  "test_gri_std_s0g_llmbase_setr.csv": {
+   "rows": 3148,
+   "requirements": 787,
+   "methods": [
+    "setr",
+    "setr_only",
+    "tok_setr",
+    "tokx_setr"
+   ],
+   "columns": [
+    "rid",
+    "report",
+    "split",
+    "topic",
+    "method",
+    "delta",
+    "n_gold",
+    "pcov",
+    "segcov",
+    "complete",
+    "red",
+    "n_sel",
+    "k_used",
+    "n_raw",
+    "ptok",
+    "ctok",
+    "lat",
+    "tokens_c4",
+    "tokens_exact"
+   ],
+   "dropped": [
+    "sel"
+   ],
+   "sha256": "58bf31010dc884cbbb5f4e87906f481c2a05645080a12b38747e62761a1a7ac8"
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "_note": "Settings of the runs reported in the paper (Supplementary Section S6). The 'flags' entries are the command-line arguments used; OUT is the working directory. Parameters marked tuned were selected on the tuning split; the test splits were run once with these values.",
+ "llm": {
+  "model": "qwen3.5-9b-nvfp4 (configs/models.json)",
+  "served_name": "qwen35",
+  "thinking": false,
+  "output": "JSON schema",
+  "temperature": {
+   "decomposition_samples": 0.7,
+   "everything_else": 0.0
+  },
+  "server": "vLLM 0.32 (see README, Installation)"
+ },
+ "budget": {
+  "k": 10,
+  "B": 4096,
+  "token_counter": "Qwen3.5 tokenizer, add_special_tokens=False (scripts/indexing/count_tokens.py)",
+  "token_rule": "gain (largest marginal gain among fitting candidates; chosen on the tuning split: PCov 75.7 against 70.7 for gain per token)"
+ },
+ "decomposition": {
+  "max_aspects": 7,
+  "min_aspects": 3,
+  "samples": 3,
+  "merge_cosine": 0.85,
+  "min_support": 2,
+  "seed": 0,
+  "cached": "data/decompositions/aspects_qwen35_std_s0.json"
+ },
+ "candidates": {
+  "M": 30,
+  "M_rewrite": 20,
+  "rrf_k": 60
+ },
+ "relevance": {
+  "cross_encoder": "bge-reranker-v2-m3, 512 tokens",
+  "calibration": "logistic on CE logit, log(1 + rank), absence (platt_tune_std_s0_rank.json)",
+  "gamma": 0.5,
+  "w0": 0.0
+ },
+ "prior": {
+  "lambda": 0.1,
+  "beta": [
+   0.5,
+   0.25,
+   0.25
+  ],
+  "pagerank_restart": 0.15
+ },
+ "reretrieval": {
+  "tau": 0.7,
+  "R": 2,
+  "branch": "restart-or-continue"
+ },
+ "baselines": {
+  "mmr_lambda": 0.9,
+  "xquad_lambda": 0.9,
+  "context_bubble": "cal,1.01,1.0,0.0",
+  "besc": "lex,12,0.5"
+ },
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 0,
+  "cluster": "report (and company with report_robustness.py --by-company)"
+ },
+ "flags": {
+  "select_test": "--variant std_s0 --aspects aspects_qwen35_std_s0.json --platt platt_tune_std_s0_rank.json --lam 0.1 --beta 0.5,0.25,0.25 --w0 0 --gamma 0.5 --mmr-lam 0.9 --xquad-lam 0.9 --tok-file OUT/tokens_qwen35.parquet",
+  "select_tune": "--variant std_s0 --aspects aspects_qwen35_std_s0.json --platt platt_tune_std_s0_rank.json --lam 0.1 --beta 0.5,0.25,0.25 --w0 0 --gamma 0.5 --tok-file OUT/tokens_qwen35_all.parquet",
+  "reretrieve": "--variant std_s0 --aspects aspects_qwen35_std_s0.json --platt platt_tune_std_s0_rank.json --lam 0.1 --beta 0.5,0.25,0.25 --w0 0 --gamma 0.5 --tau 0.7 --R 2",
+  "reretrieve_token_budget": "--budget tok --rule gain --B 4096 --tok-file OUT/tokens_qwen35.parquet",
+  "budget_table": "--exact"
+ }
+}

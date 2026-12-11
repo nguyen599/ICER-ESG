@@ -1,0 +1,44 @@
+{
+ "_note": "Models of the paper's runs. sha256 is the checksum of the weights file named in 'file'; verify a download with sha256sum. Kaggle Models mirrors are given where the runs loaded them from Kaggle; the Hugging Face repositories hold the same models.",
+ "qwen3.5-9b-nvfp4": {
+  "role": "LLM for decomposition, rewriting, the LLM-based baselines and the reader (served name qwen35); its tokenizer counts the token budget",
+  "source": "kaggle.com/models/rohitraje0493/qwen/transformers/qwen3.5-9b-nvfp4/1",
+  "file": "model.safetensors",
+  "sha256": "a1304acf8325cee90075bf8eb7f5e973ef893c7d497ded92e7d720f0e7178749"
+ },
+ "bge-m3": {
+  "role": "dense retriever of ICER and the hybrid baselines",
+  "hf": "BAAI/bge-m3",
+  "source": "kaggle.com/models/andreasbis/baai-bge-m3/transformers/default/1",
+  "file": "pytorch_model.bin",
+  "sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38"
+ },
+ "bge-reranker-v2-m3": {
+  "role": "cross-encoder relevance",
+  "hf": "BAAI/bge-reranker-v2-m3",
+  "source": "kaggle.com/models/andreasbis/baai-bge-reranker-v2-m3/transformers/default/1",
+  "file": "model.safetensors",
+  "sha256": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286"
+ },
+ "gte-large-en-v1.5": {
+  "role": "dense baseline and starting point of gte-FT (transformers 5.20, native gte model type)",
+  "hf": "Alibaba-NLP/gte-large-en-v1.5",
+  "revision": "104333d6af6f97649377c2afbde10a7704870c7b",
+  "remote_code": {
+   "hf": "Alibaba-NLP/new-impl",
+   "revision": "40ced75c3017eb27626c9d4ea981bde21a2662f4"
+  },
+  "file": "model.safetensors",
+  "sha256": "1b968ebf8cd5e54703a54b805d642b5e6c8dea3f738ed10f1a2cd35008e00ca6"
+ },
+ "gte-FT": {
+  "role": "gte-large-en-v1.5 fine-tuned on 50 ESG-CID training reports; not distributed (trained on CC BY-NC-ND data); rebuild with scripts/baselines/ft_gte.py"
+ },
+ "qwen3-embedding-4b": {
+  "role": "dense baseline",
+  "hf": "Qwen/Qwen3-Embedding-4B"
+ },
+ "gemma-4-12b": {
+  "role": "LLM of the backbone experiment (quantization-aware trained, 4-bit weights; served name gemma4)"
+ }
+}

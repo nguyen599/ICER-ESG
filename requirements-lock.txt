@@ -1,0 +1,23 @@
+# Exact versions of the runs reported in the paper (Python 3.12.13, Linux, NVIDIA L4, CUDA 13.0, driver 580).
+# requirements.txt gives the compatible ranges; install this file to reproduce the environment exactly:
+#   pip install -r requirements-lock.txt
+# The LLM server ran in the same environment (vllm 0.32.1rc1.dev0+gcac742b2b2, a nightly build of 0.32.1;
+# install vllm separately, e.g. pip install vllm==0.32.1).
+numpy==2.3.5
+pandas==2.3.3
+pyarrow==24.0.0
+scipy==1.16.3
+scikit-learn==1.6.1
+torch==2.14.0
+transformers==5.20.2    # gte-large-en-v1.5 and gte-FT jobs; the other jobs ran with 5.24.1 (same results for BGE-M3 and bge-reranker-v2-m3)
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface-hub==2.4.0
+sentence-transformers==5.4.1
+bm25s==0.3.16
+nltk==3.9.1
+openai==3.59.0
+requests==2.34.2
+openpyxl==3.1.5
+umap-learn==0.5.12
+pymupdf>=1.24           # standards and external-benchmark PDFs (data preparation only; not pinned in the GPU runs)

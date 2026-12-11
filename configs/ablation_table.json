@@ -1,0 +1,286 @@
+{
+ "columns": [
+  [
+   "test_gri",
+   "pcov"
+  ],
+  [
+   "test_gri",
+   "pcov_2"
+  ],
+  [
+   "test_esrs",
+   "pcov"
+  ],
+  [
+   "test_esrs",
+   "pcov_2"
+  ],
+  [
+   "test_esrs",
+   "complete_2"
+  ]
+ ],
+ "rows": [
+  [
+   "ICER (full, R=2)",
+   {
+    "test_gri": [
+     "test_gri_std_s0_rr2.csv",
+     "icer_R2"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_rr2.csv",
+     "icer_R2"
+    ]
+   }
+  ],
+  [
+   "ICER without re-retrieval (R=0)",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "abl_full"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "abl_full"
+    ]
+   }
+  ],
+  [
+   "Decomposition of the title only",
+   {
+    "test_gri": [
+     "test_gri_title_s0_main.csv",
+     "abl_full"
+    ],
+    "test_esrs": [
+     "test_esrs_title_s0_main.csv",
+     "abl_full"
+    ]
+   }
+  ],
+  [
+   "One decomposition sample",
+   {
+    "test_gri": [
+     "test_gri_1samp_main.csv",
+     "abl_full"
+    ],
+    "test_esrs": [
+     "test_esrs_1samp_main.csv",
+     "abl_full"
+    ]
+   }
+  ],
+  [
+   "Uniform aspect weights",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "abl_uniform"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "abl_uniform"
+    ]
+   }
+  ],
+  [
+   "One requirement-level relevance, no aspects",
+   {
+    "test_gri": [
+     "test_gri_std_s0g_ra.csv",
+     "abl_single"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0g_ra.csv",
+     "abl_single"
+    ]
+   }
+  ],
+  [
+   "  and no prior (= calibrated ranking with dedup)",
+   {
+    "test_gri": [
+     "test_gri_std_s0g_ra.csv",
+     "abl_single_noprior"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0g_ra.csv",
+     "abl_single_noprior"
+    ]
+   }
+  ],
+  [
+   "Top-k by aspect-weighted relevance",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "topk_aspect_rel"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "topk_aspect_rel"
+    ]
+   }
+  ],
+  [
+   "Facility-location coverage",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "abl_fl"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "abl_fl"
+    ]
+   }
+  ],
+  [
+   "Chunk-level probabilistic coverage",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "abl_chunk"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "abl_chunk"
+    ]
+   }
+  ],
+  [
+   "Token budget B=4,096, not k=10",
+   {
+    "test_gri": [
+     "test_gri_std_s0g_tokx3.csv",
+     "abl_tok_gain"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0g_tokx3.csv",
+     "abl_tok_gain"
+    ]
+   }
+  ],
+  [
+   "Token budget, greedy by gain per token",
+   {
+    "test_gri": [
+     "test_gri_std_s0g_tokx3.csv",
+     "abl_tok"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0g_tokx3.csv",
+     "abl_tok"
+    ]
+   }
+  ],
+  [
+   "No prior (lambda=0)",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "abl_noprior"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "abl_noprior"
+    ]
+   }
+  ],
+  [
+   "Without section affinity",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "abl_no_aff"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "abl_no_aff"
+    ]
+   }
+  ],
+  [
+   "Without graph propagation",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "abl_no_ppr"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "abl_no_ppr"
+    ]
+   }
+  ],
+  [
+   "Without numeric match",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "abl_no_num"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "abl_no_num"
+    ]
+   }
+  ],
+  [
+   "Uncalibrated cross-encoder scores",
+   {
+    "test_gri": [
+     "test_gri_std_s0_main.csv",
+     "abl_uncal"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_main.csv",
+     "abl_uncal"
+    ]
+   }
+  ],
+  [
+   "Without the rank features",
+   {
+    "test_gri": [
+     "test_gri_std_s0_abl_ce.csv",
+     "abl_full"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_abl_ce.csv",
+     "abl_full"
+    ]
+   }
+  ],
+  [
+   "Without title gating (gamma=0)",
+   {
+    "test_gri": [
+     "test_gri_std_s0_abl_g0.csv",
+     "abl_full"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_abl_g0.csv",
+     "abl_full"
+    ]
+   }
+  ],
+  [
+   "Restart only",
+   {
+    "test_gri": [
+     "test_gri_std_s0_rr2rs.csv",
+     "icer_R2"
+    ],
+    "test_esrs": [
+     "test_esrs_std_s0_rr2rs.csv",
+     "icer_R2"
+    ]
+   }
+  ]
+ ]
+}

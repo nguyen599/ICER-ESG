@@ -1,0 +1,24 @@
+# experiment outputs and downloaded data (ESG-CID and the benchmarks are not redistributed)
+out/
+ext/
+ext_out*/
+mmesg_src/
+models/
+logs/
+cache/
+*.parquet
+*.npy
+*.pkl
+*.jsonl
+*.log
+*.pdf
+*.xhtml
+mmesg_links.json
+main_table.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv*/
+.ipynb_checkpoints/
